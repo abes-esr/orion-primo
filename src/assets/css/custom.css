@@ -1,0 +1,301 @@
+
+/* ABES - vue 33CATESR_INST:TEST uniquement - 12/10/2026.
+ * Palette issue de la charte web fournie, valeurs Web.
+ * Typographie : repli sans serif prévu par la charte, sans appel externe.
+ */
+:root {
+  --sys-primary: #252c61 !important;
+  --sys-on-primary: #ffffff !important;
+  --sys-primary-container: #e8edf6 !important;
+  --sys-on-primary-container: #252c61 !important;
+  --sys-secondary: #295494 !important;
+  --sys-secondary-container: #e8edf6 !important;
+  --sys-on-secondary-container: #252c61 !important;
+  --sys-surface-tint: #252c61 !important;
+  --sys-background: #ffffff !important;
+  --sys-surface: #ffffff !important;
+  --sys-on-surface: #333333 !important;
+  --sys-on-background: #333333 !important;
+  --sys-surface-container: #f5f5f5 !important;
+  --sys-surface-container-low: #f5f5f5 !important;
+  --sys-surface-container-high: #ececec !important;
+  --sys-surface-container-highest: #ececec !important;
+  --sys-surface-variant: #ececec !important;
+  --darkText: #333333;
+  --lightText: #666666;
+  --abes-body-font: Roboto, Arial, Helvetica, sans-serif;
+}
+
+body,
+input,
+button,
+select,
+textarea {
+  font-family: var(--abes-body-font) !important;
+}
+
+/* Le fichier library-logo.png fourni remplace réellement Clarivate. */
+nde-logo img {
+  height: 100px !important;
+  width: auto !important;
+  max-width: 155px;
+  object-fit: contain;
+}
+
+header.header .header-container {
+  min-height: 124px;
+  height: auto !important;
+  background: #ffffff;
+}
+
+/* Gouttière blanche : les quatre angles de l'image deviennent visibles.
+ * Ne pas masquer le panneau des suggestions ni réduire la recherche. */
+nde-landing-search-section .landing-search-background-image {
+  width: calc(100vw - 32px) !important;
+  max-width: calc(100vw - 32px) !important;
+  margin-left: calc(50% - 50vw + 16px) !important;
+  margin-right: calc(50% - 50vw + 16px) !important;
+  margin-top: 16px;
+}
+
+nde-landing-search-section .custom-search-bar-container,
+nde-landing-search-section .landing-search-background-img,
+nde-landing-search-section .background-overlay {
+  border-radius: 16px !important;
+}
+
+nde-landing-search-section .background-overlay {
+  background-color: #252c61 !important;
+  opacity: .82 !important;
+}
+
+nde-landing-search-section .custom-search-bar-container h2 {
+  color: #ffffff !important;
+}
+
+nde-logo a:focus-visible,
+header.header a:focus-visible {
+  outline: 3px solid #295494;
+  outline-offset: 4px;
+}
+
+@media (max-width: 599.98px) {
+  nde-logo.margin-left-huge {
+    margin-left: 12px !important;
+  }
+}
+
+/* Le bloc seul est stylé ; aucun composant Primo existant n'est modifié. */
+#abes-calames-search {
+  box-sizing: border-box;
+  width: calc(100% - 56px);
+  margin: 24px 28px 32px;
+  padding: 24px;
+  border: 1px solid #6541e0;
+  border-radius: 8px;
+  background: #f4f0fc;
+  color: #202124;
+}
+#abes-calames-search h2 { margin: 0 0 8px; font-size: 1.375rem; line-height: 1.4; }
+#abes-calames-search p { margin: 0 0 16px; line-height: 1.5; }
+#abes-calames-search label { display: block; margin-bottom: 8px; font-weight: 600; }
+#abes-calames-search .abes-calames-controls { display: flex; flex-wrap: wrap; gap: 12px; }
+#abes-calames-search input {
+  box-sizing: border-box; flex: 1 1 220px; min-width: 0;
+  padding: 12px 16px; border: 1px solid #68616e; border-radius: 6px;
+  background: #fff; color: #202124; font: inherit;
+}
+#abes-calames-search button {
+  padding: 12px 20px; border: 1px solid #5934c9; border-radius: 6px;
+  background: #5934c9; color: #fff; font: inherit; font-weight: 600; cursor: pointer;
+}
+#abes-calames-search button:hover { background: #432494; }
+#abes-calames-search input:focus-visible, #abes-calames-search button:focus-visible {
+  outline: 3px solid #202124; outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  #abes-calames-search { width: calc(100% - 32px); margin: 20px 16px; padding: 16px; }
+  #abes-calames-search input, #abes-calames-search button { flex-basis: 100%; width: 100%; }
+}
+
+
+
+/* ABES - TEST - 27/10/2026 : titre et chevron sur une meme ligne.
+ * Aucun deplacement du DOM ; boutons, notes et depliage natifs conserves.
+ */
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1rem;
+  align-items: center;
+}
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 > button.title {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  justify-self: start;
+  text-align: start;
+  white-space: normal;
+}
+nde-locations-container nde-location .getit-library-title {
+  overflow-wrap: anywhere;
+}
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 > button.title + div {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
+}
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 > nde-holding-properties {
+  grid-column: 1 / -1;
+}
+
+/* ABES - TESTCAMPUS - 28/10/2026 : typographie commune et ligne de cote visible. */
+nde-locations-container .abes-campus-heading,
+nde-locations-container .abes-campus-toggle,
+nde-locations-container .abes-campus-toggle span,
+nde-locations-container nde-location button.title,
+nde-locations-container nde-location .abes-campus-label,
+nde-locations-container nde-location .getit-library-title,
+nde-locations-container nde-location .location-brief-properties-container,
+nde-locations-container nde-location .location-brief-properties-container span {
+  font-family: Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 18px !important;
+  color: #000 !important;
+}
+nde-locations-container .abes-campus-toggle {
+  align-items: center;
+}
+nde-locations-container .abes-campus-toggle > span:first-child {
+  min-width: 0;
+}
+nde-locations-container .abes-campus-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+/* Exposer les deux enfants de la ligne native dans la grille de l'en-tete :
+ * chevron ligne 1 a droite ; sous-localisation et cote ligne 2 pleine largeur.
+ * Les notes restent en dessous. Aucun bouton ni contenu natif n'est retire.
+ */
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 {
+  row-gap: 0;
+}
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 > button.title {
+  align-self: center;
+}
+nde-locations-container nde-location .accordion-header > .flex-column.flex-1 > button.title + div {
+  display: contents;
+}
+nde-locations-container nde-location .location-brief-properties-container {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-width: 0;
+}
+nde-locations-container nde-location .location-brief-properties-container + div {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
+  align-self: center;
+  align-items: center;
+}
+nde-locations-container nde-location .accordion-header .basic-button mat-icon {
+  color: #000 !important;
+}
+
+/* ABES - TESTCAMPUSUI - 04/11/2026 : fond neutre et geometrie contenue. */
+nde-locations-container .abes-campus-toggle {
+  background: transparent;
+  box-sizing: border-box;
+  max-width: 100%;
+  align-items: center;
+}
+nde-locations-container .abes-campus-toggle .abes-campus-arrow {
+  font-size: 20px !important;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  flex: 0 0 auto;
+}
+
+/* ABES - TESTCAMPUSUI - 04/11/2026 : filtre unique et stable par campus. */
+.abes-campus-filtered-out,
+.abes-campus-native-filter-hidden { display: none !important; }
+.abes-campus-filter {
+  display: flex;
+  flex: 1 1 20rem;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  min-width: 0;
+  font: 15px/1.4 Arial, sans-serif;
+  color: #000;
+}
+.abes-campus-filter select {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  flex: 0 1 28rem;
+  padding: .5rem;
+  border: 1px solid #295494;
+  border-radius: .25rem;
+  background: #fff;
+  color: #000;
+  font: inherit;
+}
+.abes-campus-filter button {
+  padding: .5rem .75rem;
+  border: 1px solid #295494;
+  border-radius: .25rem;
+  background: #fff;
+  color: #000;
+  font: inherit;
+  cursor: pointer;
+}
+.abes-campus-filter button:disabled { opacity: .5; cursor: default; }
+.abes-campus-filter select:focus-visible,
+.abes-campus-filter button:focus-visible { outline: 3px solid #295494; outline-offset: 2px; }
+.abes-campus-filter-status { flex-basis: 100%; }
+@media (max-width: 480px) {
+  .abes-campus-filter { flex-basis: 100%; }
+  .abes-campus-filter select { flex-basis: 100%; width: 100%; }
+}
+
+.abes-facet-status {
+  position: fixed;
+  z-index: 20;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  width: max-content;
+  max-width: calc(100vw - 16px);
+  padding: .65rem .85rem;
+  background: #fff;
+  color: #252c61;
+  border-radius: .4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.abes-facet-spinner {
+  flex: 0 0 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: abes-facet-spin .8s linear infinite;
+}
+
+@keyframes abes-facet-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .abes-facet-spinner { animation: none; }
+}

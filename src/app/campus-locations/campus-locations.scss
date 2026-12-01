@@ -1,0 +1,14 @@
+.abes-campus-heading { margin: .25rem 0; font-size: 1rem; }
+.abes-campus-toggle {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  width: 100%; padding: .8rem 1rem; border: 1px solid #295494; border-radius: .5rem;
+  background: #edf2f8; color: #252c61; text-align: start; font: inherit;
+  cursor: pointer; overflow-wrap: anywhere;
+}
+.abes-campus-toggle:focus-visible { outline: 3px solid #295494; outline-offset: 3px; }
+.abes-campus-arrow { flex: 0 0 auto; }
+.abes-campus-toggle[aria-expanded="true"] .abes-campus-arrow { transform: rotate(180deg); }
+nde-location.abes-campus-child { margin-inline-start: 1rem; border-inline-start: 2px solid #295494; padding-inline-start: .5rem; min-width: 0; }
+nde-location.abes-campus-collapsed, .abes-campus-original { display: none !important; }
+.abes-campus-label { overflow-wrap: anywhere; }
+@media (max-width: 480px) { nde-location.abes-campus-child { margin-inline-start: .25rem; padding-inline-start: .25rem; } }
