@@ -1,3 +1,8 @@
+/**
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : extrait le nom d'établissement et le libellé de bibliothèque à partir du titre affiché dans la notice.
+ * Fonctionnement technique : consulte LIBRARY_GROUP_MAPPING si un code est fourni, sinon découpe la chaîne au premier ':' (heuristique d'affichage).
+ */
 import { LibraryGroupMapping, LocationGroup } from './library-group-mapping';
 
 export function splitLocationTitle(title: string): LocationGroup | null {

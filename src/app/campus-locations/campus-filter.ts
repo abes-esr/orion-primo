@@ -1,3 +1,8 @@
+/**
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : remplace le filtre natif par un sélecteur par établissement conservant toutes les options disponibles, avec bouton « Effacer » et bilan accessible (FR/EN).
+ * Fonctionnement technique : masque réversiblement le filtre natif (.abes-campus-native-filter-hidden), filtre les <nde-location> chargés via .abes-campus-filtered-out et réinitialise la sélection au changement de notice (docid).
+ */
 import { resolveLocationGroup } from './location-grouping';
 import { LIBRARY_GROUP_MAPPING } from './library-group-mapping';
 

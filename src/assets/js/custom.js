@@ -1,3 +1,8 @@
+/*
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : ajoute le bloc de recherche externe Calames sur l'accueil et affiche un indicateur de chargement tant que les facettes latérales se chargent.
+ * Fonctionnement technique : observe le DOM via MutationObserver/requestAnimationFrame, injecte #abes-calames-search sur /nde/home?vid=33CATESR_INST:TESTCAMPUSUI et gère le bandeau .abes-facet-status.
+ */
 /* ABES – recherche externe Calames*/
 (function () {
   'use strict';

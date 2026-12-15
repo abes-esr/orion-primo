@@ -1,3 +1,8 @@
+/**
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : regroupe les localisations contiguës sous des accordéons par établissement, conserve cotes/détails natifs et replie tout au retour sur « Tous les établissements ».
+ * Fonctionnement technique : observe le DOM via MutationObserver (regroupé par requestAnimationFrame), restaure les nœuds avant chaque réconciliation et pilote les classes CSS sans déplacer les <nde-location> Angular.
+ */
 import { resolveLocationGroup } from './location-grouping';
 import { LIBRARY_GROUP_MAPPING } from './library-group-mapping';
 import { CampusGroupFilter } from './campus-filter';

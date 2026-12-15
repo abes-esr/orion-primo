@@ -1,3 +1,8 @@
+/*
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : applique la charte ABES, le bandeau d'accueil arrondi, le style Calames, la typographie Arial 15 px, le fond transparent avec chevrons 20 px, le filtre établissement et le bandeau de chargement des facettes.
+ * Fonctionnement technique : surcharge les variables CSS Material/NDE (--sys-*), la grille de .accordion-header pour exposer la cote, et les classes .abes-campus-* / .abes-facet-*.
+ */
 
 /* ABES - vue 33CATESR_INST:TEST uniquement - 12/10/2026.
  * Palette issue de la charte web fournie, valeurs Web.

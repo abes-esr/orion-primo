@@ -1,3 +1,8 @@
+/**
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : active le regroupement et le filtre par établissement uniquement sur TESTCAMPUSUI (et en local).
+ * Fonctionnement technique : monte CampusLocationsController sur le conteneur des localisations (nde-get-it / .locations-container) hors zone Angular.
+ */
 import { Component, ElementRef, NgZone, OnDestroy, OnInit } from '@angular/core';
 import { CampusLocationsController } from './campus-locations.controller';
 

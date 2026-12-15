@@ -1,3 +1,8 @@
+/*
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : active les styles de base du regroupement et des accordéons d'établissements dans la notice.
+ * Fonctionnement technique : importe le partiel SCSS campus-locations dans le bundle global styles.*.css.
+ */
 /* You can add global styles to this file, and also import other style files */
 @use '@angular/material' as mat;
 @use './app/campus-locations/campus-locations';

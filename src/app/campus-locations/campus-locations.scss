@@ -1,3 +1,8 @@
+/*
+ * Vue : 33CATESR_INST:TESTCAMPUSUI
+ * Impact fonctionnel : met en forme les en-têtes d'établissements, l'indentation des bibliothèques enfants et le masquage des groupes repliés (desktop et <= 480 px).
+ * Fonctionnement technique : définit les classes .abes-campus-heading, .abes-campus-toggle, .abes-campus-arrow, .abes-campus-child et .abes-campus-collapsed.
+ */
 .abes-campus-heading { margin: .25rem 0; font-size: 1rem; }
 .abes-campus-toggle {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
