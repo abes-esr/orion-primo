@@ -1,0 +1,119 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.library-details {
+  margin: 0.35rem 0 0.75rem;
+  padding: 0.9rem 1rem;
+
+  border-left: 3px solid #5b3fe5;
+  background: #fafafa;
+
+  color: #262626;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.library-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+
+  margin-bottom: 0.8rem;
+
+  color: #555;
+  font-size: 0.82rem;
+}
+
+.library-meta span {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.library-meta strong {
+  color: #333;
+}
+
+.library-row {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr);
+  gap: 0.55rem;
+
+  margin: 0.65rem 0;
+}
+
+.library-icon {
+  color: #5b3fe5;
+  font-size: 1rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.library-label {
+  margin-bottom: 0.1rem;
+
+  color: #333;
+  font-weight: 600;
+}
+
+.library-secondary {
+  margin-top: 0.25rem;
+
+  color: #666;
+  font-size: 0.86rem;
+}
+
+.library-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+}
+
+.library-details a {
+  color: #5b3fe5;
+  text-decoration: none;
+}
+
+.library-details a:hover,
+.library-details a:focus {
+  text-decoration: underline;
+}
+
+.library-actions {
+  margin-top: 0.85rem;
+  padding-top: 0.7rem;
+
+  border-top: 1px solid #e5e5e5;
+}
+
+.catalog-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+
+  font-weight: 600;
+}
+
+.loading {
+  color: #666;
+}
+
+.error {
+  color: #b00020;
+}
+
+@media (max-width: 600px) {
+  .library-details {
+    padding: 0.75rem;
+  }
+
+  .library-meta {
+    gap: 0.75rem;
+  }
+
+  .library-contact {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
