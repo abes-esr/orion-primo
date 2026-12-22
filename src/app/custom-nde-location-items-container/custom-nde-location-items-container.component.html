@@ -1,0 +1,131 @@
+@if (holdingInfoLoading) {
+  <div class="library-details loading">
+    Chargement des informations…
+  </div>
+}
+
+@if (holdingInfoError) {
+  <div class="library-details error">
+    {{ holdingInfoError }}
+  </div>
+}
+
+@if (!holdingInfoLoading && holdingInfo; as info) {
+
+  <div class="library-details">
+
+    <div class="library-meta">
+
+      @if (info.rcr) {
+        <span>
+          <strong>RCR</strong>
+          {{ info.rcr }}
+        </span>
+      }
+
+      @if (info.iln) {
+        <span>
+          <strong>ILN</strong>
+          {{ info.iln }}
+        </span>
+      }
+
+    </div>
+
+
+    @if (info.address) {
+      <div class="library-row">
+        <span class="library-icon">📍</span>
+
+        <div>
+          <div class="library-label">Adresse</div>
+          <div>{{ info.address }}</div>
+
+          @if (getMapUrl(info); as mapUrl) {
+            <a
+              [href]="mapUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Voir sur la carte
+            </a>
+          }
+        </div>
+      </div>
+    }
+
+
+    @if (info.open_days) {
+      <div class="library-row">
+        <span class="library-icon">🕒</span>
+
+        <div>
+          <div class="library-label">
+            Horaires d’ouverture
+          </div>
+
+          <div>{{ info.open_days }}</div>
+
+          @if (info.close_days) {
+            <div class="library-secondary">
+              Fermeture : {{ info.close_days }}
+            </div>
+          }
+        </div>
+      </div>
+    }
+
+
+    @if (info.phone_number || info.email) {
+      <div class="library-row">
+        <span class="library-icon">☎</span>
+
+        <div>
+          <div class="library-label">Contact</div>
+
+          <div class="library-contact">
+
+            @if (
+              info.phone_number &&
+              getTelephoneUrl(info.phone_number);
+              as phoneUrl
+            ) {
+              <a [href]="phoneUrl">
+                {{ info.phone_number }}
+              </a>
+            }
+
+            @if (
+              info.email &&
+              getEmailUrl(info.email);
+              as emailUrl
+            ) {
+              <a [href]="emailUrl">
+                {{ info.email }}
+              </a>
+            }
+
+          </div>
+        </div>
+      </div>
+    }
+
+
+    @if (info.deeplink) {
+      <div class="library-actions">
+
+        <a
+          class="catalog-link"
+          [href]="info.deeplink"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Consulter le catalogue
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+    }
+
+  </div>
+}
